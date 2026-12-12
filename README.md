@@ -1,11 +1,11 @@
 # 🏮 Cinderward — a roguelike deckbuilder
 
-![make.fun bounty](https://img.shields.io/badge/make.fun-roguelike%20deckbuilder%20bounty-ffc95e)
-![offline](https://img.shields.io/badge/runs-100%25%20offline-2e6e5e)
-![license](https://img.shields.io/badge/license-MIT-blue)
+[![make.fun · best-roguelike-deckbuilder-game-20261212-1600](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600.svg)](https://make.fun/bounty/best-roguelike-deckbuilder-game-20261212-1600?utm_source=github&utm_medium=readme&utm_campaign=best-roguelike-deckbuilder-game-20261212-1600)
+[![rank](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600/rsronihasan5/best-roguelike-deckbuilder-game-20261212-1600-entry/rank.svg)](https://make.fun/bounty/best-roguelike-deckbuilder-game-20261212-1600/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-roguelike-deckbuilder-game-20261212-1600)
+[![reward](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600/rsronihasan5/best-roguelike-deckbuilder-game-20261212-1600-entry/reward.svg)](https://make.fun/bounty/best-roguelike-deckbuilder-game-20261212-1600?utm_source=github&utm_medium=readme&utm_campaign=best-roguelike-deckbuilder-game-20261212-1600)
 
 Entry for the make.fun bounty **"Make the best roguelike deckbuilder game"**:
-https://make.fun/c/best-roguelike-deckbuilder-game-20261212-1600
+https://make.fun/bounty/best-roguelike-deckbuilder-game-20261212-1600
 
 You are the Lantern Keeper, descending a flooded clockwork spire. Build your
 deck card by card, read every enemy's telegraphed intent, choose your road
