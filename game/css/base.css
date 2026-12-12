@@ -1,0 +1,40 @@
+/* Cinderward base layout: HUD strip, stage, hand bar. Palette: deep teal night,
+   lantern amber, parchment, ember red, verdigris. All art is CSS/SVG in code. */
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%;overflow:hidden;background:#0a1418;font-family:Georgia,'Palatino Linotype',serif;color:#f2e6cf}
+#backdrop{position:fixed;inset:0;width:100%;height:100%;z-index:0}
+#app{position:relative;z-index:2;display:flex;flex-direction:column;height:100vh;max-width:1280px;margin:0 auto}
+#hud{display:flex;align-items:center;gap:14px;padding:7px 16px;background:linear-gradient(180deg,rgba(6,18,22,.94),rgba(6,18,22,.78));border-bottom:2px solid #b98a3c;font-size:16px;flex-wrap:wrap}
+#hud .brand{font-size:21px;letter-spacing:3px;color:#ffc95e;font-weight:bold;text-shadow:0 0 12px rgba(255,160,40,.55)}
+.hudstat{background:rgba(255,235,190,.09);border:1px solid rgba(255,201,94,.45);border-radius:14px;padding:2px 11px;white-space:nowrap}
+.hudstat b{color:#ffd98a}
+.hpbar{display:inline-block;width:130px;height:13px;background:#3a1414;border:1px solid #d98a6a;border-radius:7px;vertical-align:middle;overflow:hidden;margin-left:5px}
+.hpbar i{display:block;height:100%;background:linear-gradient(90deg,#c73e2e,#ff7a4d)}
+.relicrow{display:flex;gap:5px;margin-left:auto}
+.relic{width:32px;height:32px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#ffe9b0,#b98a3c 70%);border:2px solid #6e4f16;display:flex;align-items:center;justify-content:center;font-size:17px;cursor:help}
+.potion{width:28px;height:32px;border-radius:6px 6px 12px 12px;border:2px solid #d8c690;display:flex;align-items:center;justify-content:center;font-size:15px;cursor:pointer;background:#12303a}
+.potion:hover{filter:brightness(1.5)}
+#stage{flex:1;position:relative;overflow:hidden}
+#handbar{min-height:196px;background:linear-gradient(0deg,rgba(5,14,18,.96),rgba(5,14,18,.55) 80%,transparent);padding:6px 14px 10px;position:relative}
+button{font-family:inherit;cursor:pointer}
+.bigbtn{background:linear-gradient(180deg,#e8a83e,#a86f1d);color:#241503;border:2px solid #ffe1a0;border-radius:10px;padding:11px 30px;font-size:19px;font-weight:bold;letter-spacing:1px;box-shadow:0 4px 16px rgba(0,0,0,.5)}
+.bigbtn:hover{filter:brightness(1.15)}
+.ghostbtn{background:rgba(18,48,58,.9);color:#f2e6cf;border:1.5px solid #b98a3c;border-radius:9px;padding:8px 20px;font-size:16px}
+.ghostbtn:hover{background:rgba(38,84,98,.95)}
+#fxlayer{position:fixed;inset:0;pointer-events:none;z-index:6}
+#overlay{position:fixed;inset:0;z-index:8;display:none;align-items:center;justify-content:center;background:rgba(4,10,13,.72)}
+#overlay.open{display:flex}
+.panel{background:linear-gradient(180deg,#17333d,#0d2028);border:2.5px solid #b98a3c;border-radius:16px;padding:26px 34px;max-width:860px;max-height:92vh;overflow:auto;box-shadow:0 18px 60px rgba(0,0,0,.7);text-align:center}
+.panel h1{color:#ffc95e;letter-spacing:2px;margin-bottom:10px}
+.panel h2{color:#ffd98a;margin:14px 0 8px}
+.panel p{line-height:1.5;margin:7px 0}
+.shake{animation:shake .32s}
+@keyframes shake{0%,100%{transform:translate(0)}25%{transform:translate(-7px,3px)}55%{transform:translate(6px,-3px)}80%{transform:translate(-3px,-2px)}}
+.dmgnum{position:absolute;font-size:30px;font-weight:bold;color:#ffdf7e;text-shadow:0 2px 4px #000,0 0 14px rgba(255,120,40,.8);animation:rise 1s forwards;pointer-events:none;z-index:7}
+.dmgnum.hurt{color:#ff6a55}.dmgnum.heal{color:#8df0a0}.dmgnum.block{color:#9ad4ff}
+@keyframes rise{from{opacity:1;transform:translateY(0) scale(1.25)}to{opacity:0;transform:translateY(-64px) scale(.95)}}
+.banner{position:absolute;top:34%;left:0;right:0;text-align:center;font-size:46px;letter-spacing:6px;color:#ffc95e;text-shadow:0 3px 18px #000;pointer-events:none;animation:bannerfade 1.5s forwards;z-index:5;font-weight:bold}
+@keyframes bannerfade{0%{opacity:0;transform:scale(.85)}18%{opacity:1;transform:scale(1)}75%{opacity:1}100%{opacity:0}}
+.logbox{position:absolute;left:12px;bottom:8px;width:300px;font-size:12.5px;line-height:1.45;color:#cfe3d8;background:rgba(5,16,20,.68);border:1px solid rgba(185,138,60,.5);border-radius:9px;padding:7px 10px;max-height:128px;overflow:hidden}
+.logbox div{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+::-webkit-scrollbar{width:8px}::-webkit-scrollbar-thumb{background:#b98a3c;border-radius:4px}

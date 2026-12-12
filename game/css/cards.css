@@ -1,0 +1,44 @@
+/* Cards: parchment faces, rarity frames, cost orbs, hover lift, playable glow. */
+.hand{display:flex;justify-content:center;align-items:flex-end;gap:8px;min-height:178px}
+.card{width:138px;height:186px;border-radius:12px;position:relative;flex:0 0 auto;cursor:pointer;
+  background:linear-gradient(180deg,#f6ead0,#e6d3a8);color:#2c1d0c;border:3px solid #8a6a34;
+  box-shadow:0 7px 18px rgba(0,0,0,.55);transition:transform .13s,box-shadow .13s;user-select:none}
+.card:hover{transform:translateY(-26px) scale(1.07);z-index:9;box-shadow:0 16px 30px rgba(0,0,0,.65)}
+.card.playable{box-shadow:0 0 0 2.5px #ffd95e,0 0 22px rgba(255,190,60,.75)}
+.card.unplayable{filter:saturate(.45) brightness(.78)}
+.card.selected{transform:translateY(-34px) scale(1.1);box-shadow:0 0 0 3.5px #ff8a4d,0 18px 34px rgba(0,0,0,.7);z-index:10}
+.card.rarity-uncommon{border-color:#3f8f7a;background:linear-gradient(180deg,#eef3d8,#d9e4b4)}
+.card.rarity-rare{border-color:#c79a2e;background:linear-gradient(180deg,#fff3cf,#f0d488);box-shadow:0 0 18px rgba(255,200,70,.55)}
+.card.type-power{background:linear-gradient(180deg,#e2dcf5,#c3b8e8);border-color:#6a55b8}
+.card.type-curse{background:linear-gradient(180deg,#4a3a52,#2c2136);color:#e8d8f5;border-color:#8a5aa8}
+.card .cost{position:absolute;top:-9px;left:-9px;width:36px;height:36px;border-radius:50%;z-index:3;
+  background:radial-gradient(circle at 35% 30%,#bfeaff,#2277bb 72%);border:2.5px solid #dff4ff;color:#fff;
+  font-size:20px;font-weight:bold;display:flex;align-items:center;justify-content:center;text-shadow:0 1px 3px #000}
+.card .cname{text-align:center;font-weight:bold;font-size:14.5px;padding:7px 6px 3px;line-height:1.12;min-height:36px}
+.card .cart{height:66px;margin:2px 9px;border-radius:8px;border:1.5px solid rgba(90,60,20,.55);overflow:hidden;background:#123}
+.card .cart svg{width:100%;height:100%;display:block}
+.card .ctype{text-align:center;font-size:10.5px;letter-spacing:2px;text-transform:uppercase;opacity:.75;padding:3px 0 1px}
+.card .ctext{font-size:12.3px;line-height:1.32;text-align:center;padding:2px 8px}
+.card .ctext b{color:#a83c14}
+.card .upg{color:#1d7a3a}
+.pilebtn{position:absolute;bottom:16px;width:74px;text-align:center;cursor:pointer}
+.pilebtn .pileart{width:56px;height:76px;margin:0 auto;border-radius:8px;border:2.5px solid #b98a3c;
+  background:repeating-linear-gradient(45deg,#17333d 0 7px,#1f4654 7px 14px);display:flex;align-items:center;justify-content:center;font-size:24px;color:#ffc95e}
+.pilebtn .pilelabel{font-size:13px;margin-top:3px;color:#f2e6cf;text-shadow:0 1px 3px #000}
+#drawpile{left:16px}#discardpile{right:118px}#exhaustpile{right:16px;opacity:.85}
+.energyorb{position:absolute;left:104px;bottom:22px;width:82px;height:82px;border-radius:50%;text-align:center;
+  background:radial-gradient(circle at 38% 30%,#fff0b8,#f59a23 58%,#9a5208);border:3.5px solid #ffe9b0;color:#3a1d02;
+  box-shadow:0 0 30px rgba(255,165,40,.8);display:flex;flex-direction:column;align-items:center;justify-content:center}
+.energyorb .enum{font-size:30px;font-weight:bold;line-height:1}
+.energyorb .elab{font-size:10px;letter-spacing:2px;font-weight:bold}
+#endturn{position:absolute;right:16px;bottom:118px}
+.rewardrow{display:flex;gap:22px;justify-content:center;margin:18px 0}
+.rewardrow .card{width:158px;height:212px}
+.rewardrow .card .cart{height:80px}
+.shopgrid{display:flex;gap:16px;justify-content:center;flex-wrap:wrap;margin:14px 0}
+.shopitem{text-align:center}
+.shopitem .price{margin-top:6px;font-size:16px;color:#ffd95e;font-weight:bold}
+.shopitem.sold{opacity:.35;filter:grayscale(.8)}
+.deckgrid{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;max-height:62vh;overflow:auto;padding:8px}
+.deckgrid .card{width:118px;height:160px;cursor:default}
+.deckgrid .card:hover{transform:translateY(-6px) scale(1.04)}
